@@ -17,11 +17,11 @@ val keystoreProps = Properties().apply {
 val hasReleaseSigning = keystoreProps["storeFile"] != null
 
 android {
-    namespace = "de.kjell.zencompanion"
+    namespace = "sleepy.haven.browser"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "de.kjell.zencompanion"
+        applicationId = "sleepy.haven.browser"
         minSdk = 26
         targetSdk = 36
         versionCode = 15
@@ -140,6 +140,9 @@ dependencies {
     implementation("androidx.webkit:webkit:1.18.0")
     // The page's pull-to-refresh indicator.
     implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
+    // Installs the baseline profile (src/main/baseline-prof.txt) for sideloaded
+    // and debug installs too; Play applies it by itself.
+    implementation("androidx.profileinstaller:profileinstaller:1.4.1")
 
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20260814")

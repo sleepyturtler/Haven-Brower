@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Z-Sync"
+rootProject.name = "Haven"
 include(":app")
