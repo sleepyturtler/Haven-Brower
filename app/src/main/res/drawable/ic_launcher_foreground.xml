@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Two stacked tab cards, inside the ~66% safe zone of Android's icon mask. -->
+    <path
+        android:fillColor="#99FFFFFF"
+        android:pathData="M49,28 H69 Q76,28 76,35 V61 Q76,68 69,68 H49 Q42,68 42,61 V35 Q42,28 49,28 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M39,40 H61 Q68,40 68,47 V73 Q68,80 61,80 H39 Q32,80 32,73 V47 Q32,40 39,40 Z" />
+</vector>
